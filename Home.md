@@ -1,13 +1,38 @@
-Welcome to the MbesBeacon-Minecraft-Bedrock-Server wiki!
-# MbesBeacon 完整使用说明
+# MbesBeacon 完整使用说明（Wiki）
 
-这里是 **MbesBeacon**（Minecraft 基岩版服务器管理器）的完整文档，覆盖全部功能、参数边界与排错。
-
-软件内置「⑩ 使用帮助」只保留常用功能速查，详细说明以本 Wiki 为准。
+> 这里是 **完整文档**，覆盖 MbesBeacon 的全部功能与边界情况。
+> 软件内置的「⑩ 使用帮助」只保留常用功能的速查说明，详细内容请看本目录。
 
 ## 目录
 
-- **01 安装与更新** —— 系统要求、三步向导、版本来源、完整性校验、服务器/软件更新、删除服务器
-- **02 服务器配置** —— server.properties 常用项与高级项、校验规则、配置历史回滚
-- **03 控制台与命令** —— 启停、实时日志、搜索导出、命令补全、危险命令、常用指令
-- **04 玩家与权限** —— 权限级别、踢
+| 章节 | 内容 |
+|---|---|
+| [01 安装与更新](01-install-update) | 系统要求、首次向导、版本选择、完整性校验、服务器更新、软件更新、删除服务器 |
+| [02 服务器配置](02-config) | `server.properties` 常用项、高级模式、校验规则、配置历史回滚 |
+| [03 控制台与命令](03-console-commands) | 启停、实时日志、搜索/导出、命令补全与历史、危险命令、常用指令 |
+| [04 玩家与权限](04-players-permissions) | 在线玩家、权限级别、踢出/封禁/解封、白名单、黑名单、IP 封禁 |
+| [05 世界管理](05-worlds) | 世界列表、切换、重命名/复制/删除、存档导入导出 |
+| [06 备份与恢复](06-backups) | 手动/自动备份、恢复与回滚、保留策略、备份位置与命名 |
+| [07 包管理](07-packs) | 资源包/行为包、启用/禁用、导入（含覆盖）、删除、体积限制 |
+| [08 监控与计划任务](08-monitor-scheduler) | 性能指标、审计日志、定时重启/备份/公告、补执行机制 |
+| [09 联机与网络](09-network) | 局域网/公网联机、端口与防火墙、地址复制、端口占用检测 |
+| [10 托盘、主题与多语言](10-tray-ui-i18n) | 系统托盘、10 套主题、快捷键、中英切换 |
+| [11 安全与数据目录](11-security-data) | 认证与校验机制、签名策略、数据存放位置、备份迁移、日志位置 |
+| [12 常见问题](12-faq) | 启动、联机、配置、更新、多服务器、常见报错 |
+
+## 与软件内置帮助的关系
+
+- **内置帮助**（界面「⑩ 使用帮助」）：常用功能的速查，几屏内看得完
+- **本 Wiki**：完整说明，包含参数含义、边界条件、失败处理与排错
+
+## 其他文档
+
+- [README](https://github.com/dixinkala/MbesBeacon-Minecraft-Bedrock-Server/blob/main/README.md) · [README_EN](https://github.com/dixinkala/MbesBeacon-Minecraft-Bedrock-Server/blob/main/README_EN.md)
+- [安全政策](https://github.com/dixinkala/MbesBeacon-Minecraft-Bedrock-Server/blob/main/SECURITY.md) · [贡献指南](https://github.com/dixinkala/MbesBeacon-Minecraft-Bedrock-Server/blob/main/CONTRIBUTING.md) · [行为准则](https://github.com/dixinkala/MbesBeacon-Minecraft-Bedrock-Server/blob/main/CODE_OF_CONDUCT.md)
+- [许可证](https://github.com/dixinkala/MbesBeacon-Minecraft-Bedrock-Server/blob/main/LICENSE)（MIT）
+
+## 适用范围
+
+- Windows 10/11（主目标平台）
+- Ubuntu 20.04+（服务端管理可用；托盘在无桌面环境时自动降级）
+- 服务端版本：Minecraft Bedrock Dedicated Server 任意版本
